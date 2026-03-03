@@ -105,16 +105,44 @@ a {
 }
 
 .vantagens {
-  background: white;
-  padding: 40px;
-}
-.vantagens {
   display: grid;
-  grid-template-columns: 40px 1fr;
-  gap: 20px;
-  align-items: center;
+  grid-template-columns: auto 1fr;
+  background-color: white;
+}
+.vantagens-itens {
+  grid-column: 1;
+  margin-top: 15px;
+  margin-left: 25px;
+  text-align: center;
+}
+.vantagens-itens p {
+  font-size: 20px;
+}
+.icones {
+  display: flex;
+  margin: auto;
 }
 
-.vantagens-iten p {
+/*.vantagens {
+  background: #fff;
+  padding: 40px;
+}
+
+.vantagens-itens {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 20px;
+  padding: 20px;
+}
+
+.vantagens-itens p {
   grid-column: 2;
+}*/
+
+.rodape {
+  background: white;
+  width: 100%;
+  text-align: center;
+  padding: 40px;
+  box-sizing: border-box;
 }
